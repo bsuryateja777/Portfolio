@@ -29,7 +29,7 @@ export default function About() {
                             className="absolute w-full h-full rounded-3xl bg-gray-800 flex items-center justify-center p-4"
                             style={{ backfaceVisibility: "hidden", transform: "rotateY(180deg)" }} >
                             <p className="text-white text-lg text-center">
-                                Hi! I’m Surya — Full Stack Developer & Cloud Engineer. I build MERN apps and provision Azure infrastructure with Terraform at Accenture.
+                                Hi! I’m Surya — Cloud & DevOps Engineer. I work with Azure and Terraform at Accenture (client: Siemens) and build MERN apps and microservices.
                             </p>
                         </div>
                     </motion.div>
@@ -39,9 +39,9 @@ export default function About() {
                 <motion.div className='flex-1' initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}  viewport={{ once: true }} transition={{ duration: 0.3, delay: 0.8 }}>
                     <p className='mb-6 2xl:mb-10 font-ovo'>
 
-                        I am a Full Stack Developer and Associate Software Engineer at Accenture, currently embedded with Siemens Data Cloud (SDC L1) provisioning Azure infrastructure using Terraform — writing reusable IaC modules and supporting multi-service enterprise deployments.
+                        I am a Cloud & DevOps Engineer and Associate Software Engineer at Accenture, working with Siemens (Data Cloud) on Azure infrastructure. I contribute reusable Terraform modules to the Ai-Attack Azure codebase, which manages 924 resource groups, 306 user accounts and 91 Azure subscriptions, and I led development of Claude Code automation that turns a ServiceNow request into a validated Terraform module for account onboarding and IP whitelisting.
                         <br /><br />
-                        I have hands-on experience building full-stack MERN applications, designing modular AWS infrastructure frameworks with Terraform, and architecting event-driven microservices using Kafka and Docker. I enjoy working across the full stack — from React frontends and Node/Express APIs to cloud infrastructure and container orchestration.
+                        Outside work I build projects: a feature-flag-driven Terraform framework for AWS, a GitLab CI/CD pipeline with quality gates, event-driven microservices with Kafka and Docker, and a full-stack MERN rental marketplace with React and Node/Express.
                     </p>
 
                     <motion.ul className='grid grid-cols-1 sm:grid-cols-3 gap-5 w-full'

@@ -34,7 +34,7 @@ export default function Footer() {
 
                 <div className="flex items-center gap-2">
                     <img src={LinkedIn} alt="" className='w-4 dark:invert' />
-                    <a href="https://www.linkedin.com/in/barla-surya-teja-reddy-05b6741a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" className="hover:underline font-ovo" target="_blank" rel="noopener noreferrer" >
+                    <a href="https://www.linkedin.com/in/surya-teja-reddy-barla-05b6741a5" className="hover:underline font-ovo" target="_blank" rel="noopener noreferrer" >
                         LinkedIn
                     </a>
                 </div>

@@ -19,12 +19,11 @@ export default function Header() {
                 Hi! I'm Surya Teja Reddy<img src={handIcon} alt="" className='w-8 ' />
             </h3>
             <motion.h1 className='text-4xl sm:text-6xl lg:text-[50px] 2xl:text-[66px] font-ovo overflow-hidden' initial={{ y: -15, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} transition={{ duration: 0.8 }}>
-                A Full Stack Developer based in India.
+                A Cloud & DevOps Engineer based in Hyderabad, India.
             </motion.h1>
             <motion.p className='text-gray-500 dark:text-gray-400 mb-3 md:mb-4 2xl:mb-6' initial={{ y: -15, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} transition={{ duration: 0.8, delay: 0.2 }}>
-                Full Stack Developer with hands-on experience building MERN stack applications
-                and provisioning cloud infrastructure on Azure using Terraform and Docker.
-                Currently working with Siemens Data Cloud at Accenture.
+                Cloud & DevOps Engineer with 2 years at Accenture (client: Siemens), working with
+                Azure, Terraform and CI/CD, plus full-stack MERN and microservices projects.
             </motion.p>
 
             <div className='flex flex-col sm:flex-row gap-2 md:gap-4 2xl:mt-4'>
